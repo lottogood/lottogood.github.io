@@ -1,18 +1,18 @@
 {
-  "round": 1249,
-  "date": "2026-11-07",
+  "round": 1250,
+  "date": "2026-11-14",
   "numbers": [
-    2,
-    11,
-    16,
-    25,
-    34,
-    35
+    1,
+    5,
+    18,
+    23,
+    27,
+    28
   ],
-  "bonus": 14,
-  "firstPrizeTotal": 28350637126,
-  "firstWinners": 14,
-  "firstPrizePerWinner": 2025045509,
-  "source": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchLtEpsd=1249",
-  "updatedAt": "2026-11-07T16:59:53.038Z"
+  "bonus": 8,
+  "firstPrizeTotal": 27928480131,
+  "firstWinners": 9,
+  "firstPrizePerWinner": 3103164459,
+  "source": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchLtEpsd=1250",
+  "updatedAt": "2026-11-14T17:19:07.050Z"
 }
