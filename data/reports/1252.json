@@ -1,0 +1,1076 @@
+{
+  "round": 1252,
+  "date": "2026-11-28",
+  "title": "로또 1252회 당첨번호 9·19·23·28·33·44…1등 16명",
+  "numbers": [
+    9,
+    19,
+    23,
+    28,
+    33,
+    44
+  ],
+  "bonus": 43,
+  "prizes": [
+    {
+      "rank": "1등",
+      "match": "당첨번호 6개 일치",
+      "winners": 16,
+      "prizePerWinner": 1759099758,
+      "prizeTotal": 28145596128
+    },
+    {
+      "rank": "2등",
+      "match": "당첨번호 5개 + 보너스번호 일치",
+      "winners": 84,
+      "prizePerWinner": 55844437,
+      "prizeTotal": 4690932708
+    },
+    {
+      "rank": "3등",
+      "match": "당첨번호 5개 일치",
+      "winners": 3704,
+      "prizePerWinner": 1266451,
+      "prizeTotal": 4690934504
+    },
+    {
+      "rank": "4등",
+      "match": "당첨번호 4개 일치",
+      "winners": 166907,
+      "prizePerWinner": 50000,
+      "prizeTotal": 8345350000
+    },
+    {
+      "rank": "5등",
+      "match": "당첨번호 3개 일치",
+      "winners": 2692452,
+      "prizePerWinner": 5000,
+      "prizeTotal": 13462260000
+    }
+  ],
+  "article": {
+    "deck": "제1252회 로또6/45 추첨 결과를 당첨번호와 등수별 당첨금, 1·2등 판매점 정보로 정리했습니다.",
+    "lead": "동행복권이 발표한 제1252회 로또6/45 당첨번호는 9, 19, 23, 28, 33, 44이며, 보너스번호는 43입니다.",
+    "firstPrize": "이번 회차 1등은 16명으로, 1인당 1,759,099,758원을 받습니다. 1등 총 당첨금은 28,145,596,128원입니다.",
+    "summary": "2등은 84명, 3등은 3,704명입니다. 아래 등수별 당첨금과 공식 판매점 정보를 함께 확인할 수 있습니다.",
+    "stores": "공식 당첨판매점 조회 기준으로 1등 판매점은 16곳, 2등 판매점은 84곳입니다. 판매점 정보는 추후 정정될 수 있어 방문 전 공식 조회 페이지를 다시 확인해 주세요."
+  },
+  "stores": {
+    "first": {
+      "state": "complete",
+      "total": 16,
+      "list": [
+        {
+          "order": 1,
+          "name": "남대문회현역가판15호",
+          "region": "서울",
+          "selection": "자동",
+          "address": "서울 중구 퇴계로 45-2 가판",
+          "latitude": 37.55818,
+          "longitude": 126.97767,
+          "officialStoreId": "11100903"
+        },
+        {
+          "order": 2,
+          "name": "인터넷 복권판매사이트",
+          "region": "서울",
+          "selection": "수동",
+          "address": "동행복권(dhlottery.co.kr)",
+          "latitude": 37.482063,
+          "longitude": 127.015788,
+          "officialStoreId": "51100000"
+        },
+        {
+          "order": 3,
+          "name": "인터넷 복권판매사이트",
+          "region": "서울",
+          "selection": "수동",
+          "address": "동행복권(dhlottery.co.kr)",
+          "latitude": 37.482063,
+          "longitude": 127.015788,
+          "officialStoreId": "51100000"
+        },
+        {
+          "order": 4,
+          "name": "인터넷 복권판매사이트",
+          "region": "서울",
+          "selection": "수동",
+          "address": "동행복권(dhlottery.co.kr)",
+          "latitude": 37.482063,
+          "longitude": 127.015788,
+          "officialStoreId": "51100000"
+        },
+        {
+          "order": 5,
+          "name": "우성슈퍼",
+          "region": "서울",
+          "selection": "반자동",
+          "address": "서울 강동구 구천면로 371",
+          "latitude": 37.550795,
+          "longitude": 127.13973,
+          "officialStoreId": "11100644"
+        },
+        {
+          "order": 6,
+          "name": "동일통신",
+          "region": "부산",
+          "selection": "수동",
+          "address": "부산 해운대구 선수촌로 16",
+          "latitude": 35.195415,
+          "longitude": 129.11856,
+          "officialStoreId": "12600287"
+        },
+        {
+          "order": 7,
+          "name": "다이아복권",
+          "region": "전남광주",
+          "selection": "수동",
+          "address": "전남광주 서구 운천로 129 1층",
+          "latitude": 35.144034,
+          "longitude": 126.85709,
+          "officialStoreId": "12940199"
+        },
+        {
+          "order": 8,
+          "name": "아이러브마트복권방",
+          "region": "울산",
+          "selection": "자동",
+          "address": "울산 중구 유곡로 19-1",
+          "latitude": 35.556361,
+          "longitude": 129.30722,
+          "officialStoreId": "13190041"
+        },
+        {
+          "order": 9,
+          "name": "명촌현대CU로또판매점",
+          "region": "울산",
+          "selection": "자동",
+          "address": "울산 북구 명촌10길 24",
+          "latitude": 35.551936,
+          "longitude": 129.35741,
+          "officialStoreId": "13140117"
+        },
+        {
+          "order": 10,
+          "name": "씨유 옥정인생역전점",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 양주시 화합로 1657 1층 108호(율정동)",
+          "latitude": 37.838893,
+          "longitude": 127.09021,
+          "officialStoreId": "14141448"
+        },
+        {
+          "order": 11,
+          "name": "삼성복권방",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 동두천시 어수로 100-1",
+          "latitude": 37.902219,
+          "longitude": 127.05367,
+          "officialStoreId": "14190032"
+        },
+        {
+          "order": 12,
+          "name": "달콤 설레임",
+          "region": "경기",
+          "selection": "수동",
+          "address": "경기 남양주시 먹갓로 23 2호",
+          "latitude": 37.656272,
+          "longitude": 127.27446,
+          "officialStoreId": "14140139"
+        },
+        {
+          "order": 13,
+          "name": "공근로또",
+          "region": "강원",
+          "selection": "수동",
+          "address": "강원 횡성군 학담시장1길 8 1층 CU",
+          "latitude": 37.535388,
+          "longitude": 127.96255,
+          "officialStoreId": "14240212"
+        },
+        {
+          "order": 14,
+          "name": "공근로또",
+          "region": "강원",
+          "selection": "수동",
+          "address": "강원 횡성군 학담시장1길 8 1층 CU",
+          "latitude": 37.535388,
+          "longitude": 127.96255,
+          "officialStoreId": "14240212"
+        },
+        {
+          "order": 15,
+          "name": "로또 가경뜨란채",
+          "region": "충북",
+          "selection": "자동",
+          "address": "충북 청주시 흥덕구 풍년로 58 편의점",
+          "latitude": 36.618744,
+          "longitude": 127.4388,
+          "officialStoreId": "14340183"
+        },
+        {
+          "order": 16,
+          "name": "경남슈퍼",
+          "region": "경남",
+          "selection": "자동",
+          "address": "경남 창원시 마산합포구 용마로 88-1",
+          "latitude": 35.220694,
+          "longitude": 128.58309,
+          "officialStoreId": "14800096"
+        }
+      ]
+    },
+    "second": {
+      "state": "complete",
+      "total": 84,
+      "list": [
+        {
+          "order": 1,
+          "name": "대박집",
+          "region": "서울",
+          "selection": "자동",
+          "address": "서울 중구 퇴계로 407 1층 오른쪽 끝집",
+          "latitude": 37.565584,
+          "longitude": 127.01679,
+          "officialStoreId": "11140998"
+        },
+        {
+          "order": 2,
+          "name": "제이복권방",
+          "region": "서울",
+          "selection": "자동",
+          "address": "서울 종로구 종로 225-1 평창빌딩 1층 103호",
+          "latitude": 37.571252,
+          "longitude": 127.00283,
+          "officialStoreId": "11190121"
+        },
+        {
+          "order": 3,
+          "name": "평안당",
+          "region": "서울",
+          "selection": "반자동",
+          "address": "서울 종로구 종로 219",
+          "latitude": 37.571222,
+          "longitude": 127.00217,
+          "officialStoreId": "11101602"
+        },
+        {
+          "order": 4,
+          "name": "황금밭복권판매점",
+          "region": "서울",
+          "selection": "자동",
+          "address": "서울 종로구 종로3길 44 1층",
+          "latitude": 37.572338,
+          "longitude": 126.97942,
+          "officialStoreId": "11141858"
+        },
+        {
+          "order": 5,
+          "name": "행복드림로또",
+          "region": "서울",
+          "selection": "자동",
+          "address": "서울 은평구 진관3로 21 1층 120호",
+          "latitude": 37.639231,
+          "longitude": 126.91935,
+          "officialStoreId": "11142217"
+        },
+        {
+          "order": 6,
+          "name": "대박복권마을",
+          "region": "서울",
+          "selection": "자동",
+          "address": "서울 영등포구 당산로 140",
+          "latitude": 37.527101,
+          "longitude": 126.89715,
+          "officialStoreId": "11190018"
+        },
+        {
+          "order": 7,
+          "name": "잠실매점",
+          "region": "서울",
+          "selection": "반자동",
+          "address": "서울 송파구 올림픽로 269 잠실역 8번출구 앞 가판",
+          "latitude": 37.514459,
+          "longitude": 127.10058,
+          "officialStoreId": "11101248"
+        },
+        {
+          "order": 8,
+          "name": "인터넷 복권판매사이트",
+          "region": "서울",
+          "selection": "수동",
+          "address": "동행복권(dhlottery.co.kr)",
+          "latitude": 37.482063,
+          "longitude": 127.015788,
+          "officialStoreId": "51100000"
+        },
+        {
+          "order": 9,
+          "name": "인터넷 복권판매사이트",
+          "region": "서울",
+          "selection": "자동",
+          "address": "동행복권(dhlottery.co.kr)",
+          "latitude": 37.482063,
+          "longitude": 127.015788,
+          "officialStoreId": "51100000"
+        },
+        {
+          "order": 10,
+          "name": "인터넷 복권판매사이트",
+          "region": "서울",
+          "selection": "자동",
+          "address": "동행복권(dhlottery.co.kr)",
+          "latitude": 37.482063,
+          "longitude": 127.015788,
+          "officialStoreId": "51100000"
+        },
+        {
+          "order": 11,
+          "name": "인터넷 복권판매사이트",
+          "region": "서울",
+          "selection": "수동",
+          "address": "동행복권(dhlottery.co.kr)",
+          "latitude": 37.482063,
+          "longitude": 127.015788,
+          "officialStoreId": "51100000"
+        },
+        {
+          "order": 12,
+          "name": "인터넷 복권판매사이트",
+          "region": "서울",
+          "selection": "자동",
+          "address": "동행복권(dhlottery.co.kr)",
+          "latitude": 37.482063,
+          "longitude": 127.015788,
+          "officialStoreId": "51100000"
+        },
+        {
+          "order": 13,
+          "name": "인터넷 복권판매사이트",
+          "region": "서울",
+          "selection": "자동",
+          "address": "동행복권(dhlottery.co.kr)",
+          "latitude": 37.482063,
+          "longitude": 127.015788,
+          "officialStoreId": "51100000"
+        },
+        {
+          "order": 14,
+          "name": "인터넷 복권판매사이트",
+          "region": "서울",
+          "selection": "수동",
+          "address": "동행복권(dhlottery.co.kr)",
+          "latitude": 37.482063,
+          "longitude": 127.015788,
+          "officialStoreId": "51100000"
+        },
+        {
+          "order": 15,
+          "name": "한아름복권판매점",
+          "region": "서울",
+          "selection": "자동",
+          "address": "서울 마포구 신수로 27 1층 우측호(현석동)",
+          "latitude": 37.544075,
+          "longitude": 126.93397,
+          "officialStoreId": "11140869"
+        },
+        {
+          "order": 16,
+          "name": "천하명당복권방",
+          "region": "서울",
+          "selection": "자동",
+          "address": "서울 동작구 동작대로7길 11",
+          "latitude": 37.479813,
+          "longitude": 126.980957,
+          "officialStoreId": "11101692"
+        },
+        {
+          "order": 17,
+          "name": "스파",
+          "region": "서울",
+          "selection": "자동",
+          "address": "서울 노원구 동일로 1493 주공10단지종합상가111",
+          "latitude": 37.661671,
+          "longitude": 127.05789,
+          "officialStoreId": "11100773"
+        },
+        {
+          "order": 18,
+          "name": "서하네",
+          "region": "서울",
+          "selection": "자동",
+          "address": "서울 구로구 개봉로20길 66",
+          "latitude": 37.493373,
+          "longitude": 126.85803,
+          "officialStoreId": "11190054"
+        },
+        {
+          "order": 19,
+          "name": "서하네",
+          "region": "서울",
+          "selection": "자동",
+          "address": "서울 구로구 개봉로20길 66",
+          "latitude": 37.493373,
+          "longitude": 126.85803,
+          "officialStoreId": "11190054"
+        },
+        {
+          "order": 20,
+          "name": "오피스복권",
+          "region": "서울",
+          "selection": "자동",
+          "address": "서울 강서구 화곡로 174-2 1층",
+          "latitude": 37.54162,
+          "longitude": 126.84098,
+          "officialStoreId": "11140021"
+        },
+        {
+          "order": 21,
+          "name": "로또카페",
+          "region": "서울",
+          "selection": "자동",
+          "address": "서울 강서구 강서로74길 3 1층 6호",
+          "latitude": 37.567894,
+          "longitude": 126.84149,
+          "officialStoreId": "11140159"
+        },
+        {
+          "order": 22,
+          "name": "플러스복권마트",
+          "region": "부산",
+          "selection": "수동",
+          "address": "부산 해운대구 해운대로 636",
+          "latitude": 35.164076,
+          "longitude": 129.16012,
+          "officialStoreId": "12600219"
+        },
+        {
+          "order": 23,
+          "name": "행복복권 나드리마트",
+          "region": "부산",
+          "selection": "자동",
+          "address": "부산 사상구 사상로 477",
+          "latitude": 35.187248,
+          "longitude": 128.9872,
+          "officialStoreId": "12690054"
+        },
+        {
+          "order": 24,
+          "name": "럭키",
+          "region": "부산",
+          "selection": "자동",
+          "address": "부산 북구 시랑로 137",
+          "latitude": 35.19547,
+          "longitude": 129.01039,
+          "officialStoreId": "12640023"
+        },
+        {
+          "order": 25,
+          "name": "복권판매점 범내골점",
+          "region": "부산",
+          "selection": "자동",
+          "address": "부산 부산진구 신천대로65번길 32",
+          "latitude": 35.148781,
+          "longitude": 129.05795,
+          "officialStoreId": "12640418"
+        },
+        {
+          "order": 26,
+          "name": "제이지컴퍼니(JGC)",
+          "region": "부산",
+          "selection": "수동",
+          "address": "부산 부산진구 연수로 43 1층",
+          "latitude": 35.174866,
+          "longitude": 129.07573,
+          "officialStoreId": "12630004"
+        },
+        {
+          "order": 27,
+          "name": "복권판매점",
+          "region": "부산",
+          "selection": "자동",
+          "address": "부산 부산진구 신암로 108",
+          "latitude": 35.150597,
+          "longitude": 129.05197,
+          "officialStoreId": "12640133"
+        },
+        {
+          "order": 28,
+          "name": "이마트24 동래메가점",
+          "region": "부산",
+          "selection": "자동",
+          "address": "부산 동래구 명륜로103번길 20 1층(명륜동)",
+          "latitude": 35.203099,
+          "longitude": 129.08206,
+          "officialStoreId": "12640407"
+        },
+        {
+          "order": 29,
+          "name": "동해슈퍼",
+          "region": "부산",
+          "selection": "자동",
+          "address": "부산 동래구 충렬대로 175",
+          "latitude": 35.204057,
+          "longitude": 129.07932,
+          "officialStoreId": "12690070"
+        },
+        {
+          "order": 30,
+          "name": "기장슈퍼",
+          "region": "부산",
+          "selection": "자동",
+          "address": "부산 기장군 차성동로 69",
+          "latitude": 35.243881,
+          "longitude": 129.21651,
+          "officialStoreId": "12690043"
+        },
+        {
+          "order": 31,
+          "name": "씨스페이스 범어사역점",
+          "region": "부산",
+          "selection": "수동",
+          "address": "부산 금정구 중앙대로 2097",
+          "latitude": 35.271634,
+          "longitude": 129.09242,
+          "officialStoreId": "12640379"
+        },
+        {
+          "order": 32,
+          "name": "다사복권편의점",
+          "region": "대구",
+          "selection": "수동",
+          "address": "대구 달성군 대실역남로 8 102호",
+          "latitude": 35.857003,
+          "longitude": 128.46482,
+          "officialStoreId": "12700235"
+        },
+        {
+          "order": 33,
+          "name": "일등복권편의점",
+          "region": "대구",
+          "selection": "자동",
+          "address": "대구 달서구 대명천로 220 1층",
+          "latitude": 35.842204,
+          "longitude": 128.53619,
+          "officialStoreId": "12710129"
+        },
+        {
+          "order": 34,
+          "name": "복권명당(서부점)",
+          "region": "대구",
+          "selection": "자동",
+          "address": "대구 달서구 월배로 452",
+          "latitude": 35.833618,
+          "longitude": 128.55478,
+          "officialStoreId": "12700079"
+        },
+        {
+          "order": 35,
+          "name": "드림복권",
+          "region": "인천",
+          "selection": "자동",
+          "address": "인천 연수구 신송로118번길 6 103호",
+          "latitude": 37.395754,
+          "longitude": 126.6531,
+          "officialStoreId": "12840458"
+        },
+        {
+          "order": 36,
+          "name": "토토죤",
+          "region": "전남광주",
+          "selection": "수동",
+          "address": "전남광주 광산구 비아중앙로31번길 10 1층",
+          "latitude": 35.221738,
+          "longitude": 126.82432,
+          "officialStoreId": "12990030"
+        },
+        {
+          "order": 37,
+          "name": "영24시",
+          "region": "울산",
+          "selection": "수동",
+          "address": "울산 동구 월봉로 60",
+          "latitude": 35.493961,
+          "longitude": 129.42454,
+          "officialStoreId": "13100032"
+        },
+        {
+          "order": 38,
+          "name": "택지 복권판매점",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 화성시 만세구 역골로 23-2 102호",
+          "latitude": 37.202011,
+          "longitude": 126.82729,
+          "officialStoreId": "14143158"
+        },
+        {
+          "order": 39,
+          "name": "올인 (all in)",
+          "region": "경기",
+          "selection": "수동",
+          "address": "경기 화성시 만세구 3.1만세로 1147",
+          "latitude": 37.135324,
+          "longitude": 126.91056,
+          "officialStoreId": "14110334"
+        },
+        {
+          "order": 40,
+          "name": "리버스 편의점",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 하남시 미사대로 520 현대지식산업센터 한강미사2차 D동 125호",
+          "latitude": 37.558866,
+          "longitude": 127.20458,
+          "officialStoreId": "14100316"
+        },
+        {
+          "order": 41,
+          "name": "고덕로또복권",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 평택시 고덕여염12길 37 1층 101호",
+          "latitude": 37.042622,
+          "longitude": 127.05291,
+          "officialStoreId": "14140514"
+        },
+        {
+          "order": 42,
+          "name": "복권",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 의정부시 태평로 75 1층",
+          "latitude": 37.739211,
+          "longitude": 127.051558,
+          "officialStoreId": "14100612"
+        },
+        {
+          "order": 43,
+          "name": "신봉행운스토아",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 용인시 수지구 신봉1로 84 신봉종합상가226호",
+          "latitude": 37.323675,
+          "longitude": 127.07646,
+          "officialStoreId": "14120097"
+        },
+        {
+          "order": 44,
+          "name": "로또휴게실",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 용인시 기흥구 용구대로 1885",
+          "latitude": 37.256442,
+          "longitude": 127.10428,
+          "officialStoreId": "14110105"
+        },
+        {
+          "order": 45,
+          "name": "민속촌삼거리 행운복권방",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 용인시 기흥구 용구대로 1869 1층",
+          "latitude": 37.254974,
+          "longitude": 127.10475,
+          "officialStoreId": "14110459"
+        },
+        {
+          "order": 46,
+          "name": "메이",
+          "region": "경기",
+          "selection": "수동",
+          "address": "경기 안양시 동안구 경수대로 715",
+          "latitude": 37.385492,
+          "longitude": 126.95078,
+          "officialStoreId": "14110264"
+        },
+        {
+          "order": 47,
+          "name": "천하명당복권방",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 안성시 중앙로 424",
+          "latitude": 37.0066,
+          "longitude": 127.27375,
+          "officialStoreId": "14190001"
+        },
+        {
+          "order": 48,
+          "name": "다모아로또",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 안산시 상록구 예술광장1로 54 108호",
+          "latitude": 37.328854,
+          "longitude": 126.8479,
+          "officialStoreId": "14110532"
+        },
+        {
+          "order": 49,
+          "name": "돼지복권슈퍼",
+          "region": "경기",
+          "selection": "수동",
+          "address": "경기 안산시 상록구 부곡로 116 102호",
+          "latitude": 37.332226,
+          "longitude": 126.86323,
+          "officialStoreId": "14140104"
+        },
+        {
+          "order": 50,
+          "name": "46중통 로또판매점",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 시흥시 중심상가로 39 106호",
+          "latitude": 37.352854,
+          "longitude": 126.7229,
+          "officialStoreId": "14141377"
+        },
+        {
+          "order": 51,
+          "name": "노다지복권방",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 성남시 분당구 성남대로916번길 20 110호",
+          "latitude": 37.41016,
+          "longitude": 127.129763,
+          "officialStoreId": "14100020"
+        },
+        {
+          "order": 52,
+          "name": "L-마트",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 부천시 오정구 삼작로 22 부천테크노파크100-103",
+          "latitude": 37.519613,
+          "longitude": 126.76327,
+          "officialStoreId": "14100427"
+        },
+        {
+          "order": 53,
+          "name": "패밀리복권방",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 남양주시 늘을1로16번길 29 늘봄타워 107호",
+          "latitude": 37.654082,
+          "longitude": 127.24333,
+          "officialStoreId": "14110205"
+        },
+        {
+          "order": 54,
+          "name": "원탑복권판매점",
+          "region": "경기",
+          "selection": "자동",
+          "address": "경기 남양주시 비룡로 133 72-4, 74-11 (2필지) 1층",
+          "latitude": 37.66355,
+          "longitude": 127.30166,
+          "officialStoreId": "14140663"
+        },
+        {
+          "order": 55,
+          "name": "돈벼락",
+          "region": "경기",
+          "selection": "반자동",
+          "address": "경기 군포시 금당로 112 101호(당동)",
+          "latitude": 37.355865,
+          "longitude": 126.94331,
+          "officialStoreId": "14140618"
+        },
+        {
+          "order": 56,
+          "name": "한성로또복권",
+          "region": "강원",
+          "selection": "자동",
+          "address": "강원 정선군 고한9길 40",
+          "latitude": 37.19686,
+          "longitude": 128.85838,
+          "officialStoreId": "14240113"
+        },
+        {
+          "order": 57,
+          "name": "세븐일레븐삼척삼원점",
+          "region": "강원",
+          "selection": "자동",
+          "address": "강원 삼척시 중앙로 185 세븐일레븐삼척삼원점",
+          "latitude": 37.440025,
+          "longitude": 129.16736,
+          "officialStoreId": "14200093"
+        },
+        {
+          "order": 58,
+          "name": "행운복권",
+          "region": "강원",
+          "selection": "자동",
+          "address": "강원 고성군 간성로 17 102호",
+          "latitude": 38.378575,
+          "longitude": 128.47312,
+          "officialStoreId": "14220001"
+        },
+        {
+          "order": 59,
+          "name": "노란공인중개사사무소",
+          "region": "충북",
+          "selection": "자동",
+          "address": "충북 청주시 흥덕구 서부로 1093 공인중개사사무실",
+          "latitude": 36.609766,
+          "longitude": 127.42308,
+          "officialStoreId": "14340246"
+        },
+        {
+          "order": 60,
+          "name": "에스마트",
+          "region": "충남",
+          "selection": "자동",
+          "address": "충남 천안시 서북구 봉서산샛길 64 CU편의점",
+          "latitude": 36.805396,
+          "longitude": 127.119267,
+          "officialStoreId": "14410058"
+        },
+        {
+          "order": 61,
+          "name": "천하제일복권명당",
+          "region": "충남",
+          "selection": "자동",
+          "address": "충남 천안시 동남구 용곡2길 103 1층",
+          "latitude": 36.791073,
+          "longitude": 127.14091,
+          "officialStoreId": "14440185"
+        },
+        {
+          "order": 62,
+          "name": "운수대통복권방",
+          "region": "충남",
+          "selection": "자동",
+          "address": "충남 천안시 동남구 대흥로 122 중앙시장 입구",
+          "latitude": 36.800488,
+          "longitude": 127.14928,
+          "officialStoreId": "14400019"
+        },
+        {
+          "order": 63,
+          "name": "로또명당인주점",
+          "region": "충남",
+          "selection": "자동",
+          "address": "충남 아산시 서해로 519-2",
+          "latitude": 36.877624,
+          "longitude": 126.89693,
+          "officialStoreId": "14410015"
+        },
+        {
+          "order": 64,
+          "name": "씨유(CU)부여수북점",
+          "region": "충남",
+          "selection": "자동",
+          "address": "충남 부여군 자온로 87",
+          "latitude": 36.27379,
+          "longitude": 126.8894,
+          "officialStoreId": "14440240"
+        },
+        {
+          "order": 65,
+          "name": "씨유 대천머드광장점",
+          "region": "충남",
+          "selection": "자동",
+          "address": "충남 보령시 해수욕장9길 2-2 1층 세븐일레븐",
+          "latitude": 36.315803,
+          "longitude": 126.51159,
+          "officialStoreId": "14440233"
+        },
+        {
+          "order": 66,
+          "name": "사자복권방",
+          "region": "전북",
+          "selection": "자동",
+          "address": "전북 전주시 완산구 황강서원3길 4-6",
+          "latitude": 35.828854,
+          "longitude": 127.100845,
+          "officialStoreId": "14540149"
+        },
+        {
+          "order": 67,
+          "name": "G(금정)마트휴게실",
+          "region": "전북",
+          "selection": "반자동",
+          "address": "전북 군산시 조촌로 66",
+          "latitude": 35.969896,
+          "longitude": 126.73805,
+          "officialStoreId": "14500103"
+        },
+        {
+          "order": 68,
+          "name": "대박찬스",
+          "region": "전북",
+          "selection": "반자동",
+          "address": "전북 군산시 칠성로 164",
+          "latitude": 35.969394,
+          "longitude": 126.67932,
+          "officialStoreId": "14500011"
+        },
+        {
+          "order": 69,
+          "name": "행운복권방",
+          "region": "전북",
+          "selection": "수동",
+          "address": "전북 고창군 중앙로 200",
+          "latitude": 35.434983,
+          "longitude": 126.69745,
+          "officialStoreId": "14590009"
+        },
+        {
+          "order": 70,
+          "name": "명당복권",
+          "region": "전북",
+          "selection": "수동",
+          "address": "전북 고창군 성산로 22 1층, 명당복권",
+          "latitude": 35.437944,
+          "longitude": 126.69457,
+          "officialStoreId": "14540166"
+        },
+        {
+          "order": 71,
+          "name": "명당복권",
+          "region": "전북",
+          "selection": "수동",
+          "address": "전북 고창군 성산로 22 1층, 명당복권",
+          "latitude": 35.437944,
+          "longitude": 126.69457,
+          "officialStoreId": "14540166"
+        },
+        {
+          "order": 72,
+          "name": "대박복권",
+          "region": "전남광주",
+          "selection": "자동",
+          "address": "전남광주 화순군 광덕로 127 고인돌공원 교차로 부근 1층 건물, 현대자동차 옆",
+          "latitude": 35.056041,
+          "longitude": 126.992205,
+          "officialStoreId": "14640011"
+        },
+        {
+          "order": 73,
+          "name": "서부슈퍼",
+          "region": "전남광주",
+          "selection": "자동",
+          "address": "전남광주 여수시 좌수영로 14",
+          "latitude": 34.741477,
+          "longitude": 127.72814,
+          "officialStoreId": "14600044"
+        },
+        {
+          "order": 74,
+          "name": "24그린마트",
+          "region": "전남광주",
+          "selection": "자동",
+          "address": "전남광주 신안군 봉리길 10 24그린마트",
+          "latitude": 35.060022,
+          "longitude": 126.211204,
+          "officialStoreId": "14610067"
+        },
+        {
+          "order": 75,
+          "name": "이마트24 순천산단점",
+          "region": "전남광주",
+          "selection": "자동",
+          "address": "전남광주 순천시 산단1길 6",
+          "latitude": 34.987878,
+          "longitude": 127.50851,
+          "officialStoreId": "14630004"
+        },
+        {
+          "order": 76,
+          "name": "구룡포명당",
+          "region": "경북",
+          "selection": "자동",
+          "address": "경북 포항시 남구 구룡포길 90-3 1층 (대로변0",
+          "latitude": 35.991238,
+          "longitude": 129.55574,
+          "officialStoreId": "14740399"
+        },
+        {
+          "order": 77,
+          "name": "행운복권방",
+          "region": "경북",
+          "selection": "자동",
+          "address": "경북 포항시 남구 원동로 28",
+          "latitude": 35.965464,
+          "longitude": 129.40321,
+          "officialStoreId": "14740001"
+        },
+        {
+          "order": 78,
+          "name": "정우네 맛있는 이야기",
+          "region": "경남",
+          "selection": "자동",
+          "address": "경남 하동군 진교중앙길 13-18",
+          "latitude": 35.027695,
+          "longitude": 127.90407,
+          "officialStoreId": "14840401"
+        },
+        {
+          "order": 79,
+          "name": "복권방",
+          "region": "경남",
+          "selection": "자동",
+          "address": "경남 창원시 마산합포구 동서북7길 55 1층",
+          "latitude": 35.204,
+          "longitude": 128.57583,
+          "officialStoreId": "14800011"
+        },
+        {
+          "order": 80,
+          "name": "산호 복권방",
+          "region": "경남",
+          "selection": "반자동",
+          "address": "경남 창원시 마산합포구 합포로 126-1 1층",
+          "latitude": 35.209319,
+          "longitude": 128.58306,
+          "officialStoreId": "14800100"
+        },
+        {
+          "order": 81,
+          "name": "행복마트복권",
+          "region": "경남",
+          "selection": "자동",
+          "address": "경남 진주시 대밭골로 79 상가 102호",
+          "latitude": 35.181964,
+          "longitude": 128.15184,
+          "officialStoreId": "14800166"
+        },
+        {
+          "order": 82,
+          "name": "목화휴게소",
+          "region": "경남",
+          "selection": "자동",
+          "address": "경남 사천시 사천대로 912",
+          "latitude": 35.001748,
+          "longitude": 128.05415,
+          "officialStoreId": "14810122"
+        },
+        {
+          "order": 83,
+          "name": "드림카페",
+          "region": "경남",
+          "selection": "자동",
+          "address": "경남 김해시 김해대로 1131 주1동 2호 복권판매점",
+          "latitude": 35.296196,
+          "longitude": 128.806589,
+          "officialStoreId": "14840281"
+        },
+        {
+          "order": 84,
+          "name": "소망복권판매점",
+          "region": "경남",
+          "selection": "자동",
+          "address": "경남 거제시 옥포대첩로7길 23 1층",
+          "latitude": 34.895103,
+          "longitude": 128.69368,
+          "officialStoreId": "14840268"
+        }
+      ]
+    }
+  },
+  "sources": {
+    "result": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchLtEpsd=1252",
+    "stores": "https://www.dhlottery.co.kr/wnprchsplcsrch/home"
+  }
+}

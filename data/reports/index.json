@@ -1,5 +1,23 @@
 [
   {
+    "round": 1252,
+    "date": "2026-11-28",
+    "title": "로또 1252회 당첨번호 9·19·23·28·33·44…1등 16명",
+    "numbers": [
+      9,
+      19,
+      23,
+      28,
+      33,
+      44
+    ],
+    "bonus": 43,
+    "firstWinners": 16,
+    "firstPrizePerWinner": 1759099758,
+    "firstStoreCount": 16,
+    "secondStoreCount": 84
+  },
+  {
     "round": 1251,
     "date": "2026-11-21",
     "title": "로또 1251회 당첨번호 14·18·19·29·40·45…1등 14명",
